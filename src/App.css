@@ -1,0 +1,204 @@
+
+body {
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.nav-link {
+  font-size: 20px;
+  margin-left: 15px;
+}
+
+.student-view {
+  padding-top: 25px;
+}
+
+.student-view h1,
+.student-detail h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.add-student-btn,
+.edit-btn {
+  background-color: #f2c744;
+  color: #4676d7;
+  text-decoration: underline;
+  font-size: 18px;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+.add-student-btn:hover,
+.edit-btn:hover {
+  background-color: #e6bb35;
+  color: #315eb5;
+}
+
+.student-list {
+  margin-top: 30px;
+  padding-left: 20px;
+}
+
+.student-list h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.student-list ul {
+  padding-left: 40px;
+}
+
+.student-list li {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.student-list a {
+  color: #4676d7;
+  text-decoration: underline;
+}
+
+.student-form {
+  max-width: 400px;
+}
+
+.student-form .form-control {
+  margin-bottom: 35px;
+  height: 55px;
+  font-size: 20px;
+}
+
+.gender-options {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  margin-bottom: 45px;
+}
+
+.gender-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gender-options input {
+  width: 18px;
+  height: 18px;
+}
+
+
+.student-detail {
+  padding-top: 20px;
+}
+
+.student-detail h1 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+
+.student-detail p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.edit-btn {
+  background-color: #f2c744;
+  color: #4676d7;
+  text-decoration: underline;
+  padding: 12px 20px;
+}
+
+.detail-actions .btn-danger {
+  padding: 12px 20px;
+}
+
+
+
+
+.class-view {
+  padding-top: 20px;
+}
+
+.class-view h1 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+
+.filter-section,
+.sort-section {
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+.filter-section select,
+.sort-section select {
+  font-size: 18px;
+  padding: 5px;
+}
+
+.class-student-list {
+  margin-top: 35px;
+  padding-left: 40px;
+}
+
+.class-student-list li {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+
+.school-view {
+  padding-top: 10px;
+}
+
+.school-view h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.school-view p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+
+.teacher-form {
+  max-width: 450px;
+  margin-bottom: 25px;
+}
+
+.teacher-form .form-control {
+  height: 48px;
+  font-size: 17px;
+}
+
+.school-view h3 {
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.school-view h4 {
+  margin-bottom: 15px;
+}
+
+.school-view table {
+  margin-top: 20px;
+}
