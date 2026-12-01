@@ -19,15 +19,31 @@ export default function StudentList() {
     <div className="student-list">
       <h2>Student List</h2>
 
-      <ul>
-        {students.map((student) => (
-          <li key={student._id}>
-            <Link to={`/students/${student._id}`}>
-              {student.name} (Age: {student.age})
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <div className="table-responsive">
+        <table className="table table-bordered student-table">
+          <thead>
+            <tr>
+              <th>Id</th>
+              <th>Student Name</th>
+              <th>Age</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {students.map((student, index) => (
+              <tr key={student._id}>
+                <td>{index + 1}</td>
+                <td>
+                  <Link to={`/students/${student._id}`}>
+                    {student.name}
+                  </Link>
+                </td>
+                <td>{student.age}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

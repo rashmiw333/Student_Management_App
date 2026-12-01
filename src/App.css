@@ -374,3 +374,36 @@ body {
   }
 }
 
+
+/* Student View Page */
+.student-view {
+  padding-top: 20px;
+}
+
+/* Student Header Section */
+.student-header {
+  background-color: #f1f3f5;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.student-header h1 {
+  margin-bottom: 20px;
+}
+
+/* Student List Section */
+.student-list-section {
+  background-color: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .student-header,
+  .student-list-section {
+    padding: 15px;
+  }
+}

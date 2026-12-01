@@ -10,21 +10,29 @@ export default function StudentView() {
 
   return (
     <div className="student-view">
-      <h1>Student View</h1>
 
-      <Link to="/students/add" className="btn add-student-btn">
-        Add student
-      </Link>
+      {/* Section 1: Student Header */}
+      <div className="student-header">
+        <h1>Student View</h1>
 
-      {status === "loading" && (
-        <p>Loading students...</p>
-      )}
+        <Link to="/students/add" className="btn add-student-btn">
+          Add student
+        </Link>
+      </div>
 
-      {status === "error" && (
-        <p className="text-danger">{error}</p>
-      )}
+      {/* Section 2: Student List */}
+      <div className="student-list-section">
+        {status === "loading" && (
+          <p>Loading students...</p>
+        )}
 
-      {status === "success" && <StudentList />}
+        {status === "error" && (
+          <p className="text-danger">{error}</p>
+        )}
+
+        {status === "success" && <StudentList />}
+      </div>
+
     </div>
   );
 }
