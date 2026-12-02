@@ -407,3 +407,15 @@ body {
     padding: 15px;
   }
 }
+
+
+/* Class and School Tables */
+.class-view .student-table,
+.school-view .student-table {
+  background-color: #ffffff;
+  margin-top: 15px;
+}
+
+.school-view .student-table th {
+  width: 45%;
+}

@@ -68,15 +68,32 @@ export default function ClassView() {
         </label>
       </div>
 
-      <ul className="class-student-list">
-        {sortedStudents.map((student) => (
-          <li key={student._id}>
-            {student.name} - {student.gender} - Marks:{" "}
-            {student.marks ?? "Unknown"} - Attendance:{" "}
-            {student.attendance ?? "Unknown"}
-          </li>
-        ))}
-      </ul>
+      {/* Student Table */}
+      <div className="table-responsive mt-4">
+        <table className="table table-bordered student-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Student Name</th>
+              <th>Gender</th>
+              <th>Marks</th>
+              <th>Attendance</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            {sortedStudents.map((student, index) => (
+              <tr key={student._id}>
+                <td>{index + 1}</td>
+                <td>{student.name}</td>
+                <td>{student.gender}</td>
+                <td>{student.marks ?? "Unknown"}</td>
+                <td>{student.attendance ?? "Unknown"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }
